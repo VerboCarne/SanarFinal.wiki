@@ -21,3 +21,5 @@ Kotlin Coroutines: o org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3
 Compose UI: o androidx.compose.ui:ui:1.5.1 o androidx.compose.material3:material3:1.2.0-alpha01
 Generative AI: o com.google.generativeai:generativeai:0.2.2 3.4 Arquitectura del Proyecto El proyecto utiliza una arquitectura MVVM (Model-View-ViewModel) para una separación clara de las responsabilidades: • Model: Maneja la base de datos Room y las entidades. • ViewModel: Procesa la lógica de la aplicación, incluyendo las interacciones con la API. • View: Compuesta por pantallas de Jetpack Compose.
 Código del Proyecto El código completo del proyecto se encuentra disponible en el siguiente repositorio de GitHub: https://github.com/VerboCarne/SanarAp/tree/main/app/src/main/java/com/example/sanar
+
+Representación visual de la aplicación: https://miro.com/app/board/uXjVLC7W02I=/
